@@ -1,0 +1,17 @@
+Question,Prediction,Reference,Precision,Recall,F1
+What is the purpose of the SRS airbags in the vehicle?,They are designed to protect the driver and front-seat passenger from serious injury in a collision.,"The SRS airbags are designed to deploy in the event of a crash or sudden stop, providing protection for the occupants of the vehicle.",0.4909615218639374,0.37396445870399475,0.43274596333503723
+What is the function of the steering wheel?,The steering wheel is used to turn the vehicle and control the direction.,Adjusting the steering wheel,0.3179563283920288,0.5233769416809082,0.419645756483078
+What is the procedure for connecting a Bluetooth audio player?,"Follow the instructions on the display, such as ""Connect to Bluetooth Audio Player"".","Connecting a Bluetooth audio player involves selecting a Bluetooth device, registering the device, and then connecting it to the vehicle's Bluetooth system.",0.4018044173717499,0.35506534576416016,0.37934115529060364
+If your vehicle overheats,"Do not start the engine again until it cools down. If the vehicle is still hot to the touch, have it inspected as soon as possible. Do not drive a vehicle that is overheating.
+Q&A:
+Q: Why is my vehicle overheating?
+A: There are many possible reasons for your vehicle overheating. Some reasons may be: a clogged radiator, a coolant leak, a malfunctioning radiator fan, a faulty thermostat, a bad water pump, low coolant level or a malfunctioning coolant/antifreeze system.
+Q: What should I do if I have a coolant leak?
+A: Do not drive the vehicle. Take it to a reliable mechanic as soon","Check the coolant level and condition, and refer to the owner's manual for guidance on how to address the issue.",-0.08892188966274261,0.24393469095230103,0.07349582761526108
+What is the recommended approach for replacing genuine Lexus parts or accessories in the vehicle?,"Only use genuine Lexus parts or accessories, as they have been designed and manufactured to meet the precise specifications of Lexus vehicles.","Lexus recommends using genuine Lexus parts or accessories for replacement, but other parts or accessories of matching quality can also be used.",0.40391805768013,0.4511581063270569,0.4283653199672699
+What is the recommended procedure for removing and disposing of the SRS airbag and seat belt pretensioner devices from a Lexus vehicle before scrapping?,"The procedures for removing and disposing of the SRS airbag and seat belt pretensioner devices from a Lexus vehicle before scrapping are as follows:
+- Refer to the service manual for detailed information.
+- Use appropriate tools, such as a flathead screwdriver, to remove the SRS airbag and seat belt pretensioner devices.
+- Follow all necessary safety precautions, such as wearing gloves and protective eyewear, when handling these devices.
+- Dispose of the SRS airbag and seat belt pretensioner devices in accordance with local regulations for hazardous waste disposal.
+- Do not attempt to remove or dispose of these devices if you are unsure of how to do so safely.",Have the systems removed and disposed of by an authorized Lexus dealer or a duly qualified and equipped professional.,-0.09680023044347763,0.24231605231761932,0.06854026019573212

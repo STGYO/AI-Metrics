@@ -1,0 +1,11 @@
+Question,Prediction,Reference,Precision,Recall,F1
+What is the recommended lubrication for the engine of the BSA D14/4 Bantam Supreme motorcycle?,Oil.,"Engine lubrication: BSA recommends using a mixture of 10W-30 oil, with a minimum of 10W-40 oil, for the engine of the BSA D14/4 Bantam Supreme motorcycle.",0.5846844911575317,-0.13808408379554749,0.19926704466342926
+Where should an inexperienced owner consult for assistance with major repair work?,An experienced mechanic.,His B.S.A. dealer,0.3868708908557892,0.24774111807346344,0.3174922466278076
+What is the recommended procedure for claiming assistance under the B.S.A. guarantee?,Contact the B.S.A. customer service number at 1-800-253-8387 for the correct procedure.,Claim assistance through the dealer from whom the motorcycle was purchased.,0.06546797603368759,0.269113153219223,0.1666197031736374
+What is the correct address of the B.S.A. Service Department?,"B.S.A. Service Department, B.S.A. Building, P.O. Box 30, Udupi - 565 001, India.
+
+Exercise 3:","B.S.A. MOTOR CYCLES LIMITED, SERVICE DEPARTMENT, ARMOURY ROAD, BIRMINGHAM 11",0.09861072152853012,-0.012801638804376125,0.04383446276187897
+What is the recommended procedure for claiming assistance under the guarantee for a new motorcycle?,"The motorcycle must be delivered to a service center for inspection and repair before being returned to the owner.
+
+Exercise 8:",The owner must do so through the dealer from whom the machine was purchased.,0.20739172399044037,0.3568003475666046,0.2821979522705078
+What is the recommended torque wrench setting for the Supreme model?,"10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·m (1.0 kgf-m, 7.0 lb-ft) or 10 N·",1 to 3,-0.6107133626937866,0.07559584826231003,-0.2906703054904938

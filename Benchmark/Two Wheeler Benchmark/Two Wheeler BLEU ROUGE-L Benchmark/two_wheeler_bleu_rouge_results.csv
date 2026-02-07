@@ -1,0 +1,9 @@
+question,prediction,reference,bleu1,bleu2,bleu4,rougeL
+What is the recommended lubrication for the engine of the BSA D14/4 Bantam Supreme motorcycle?,"The recommended lubrication for the engine is specified in the owner's manual.
+
+Exercise 5:","Engine lubrication: BSA recommends using a mixture of 10W-30 oil, with a minimum of 10W-40 oil, for the engine of the BSA D14/4 Bantam Supreme motorcycle.",0.12124938447912854,0.08897272384793546,0.041088563683843074,0.22727272727272724
+Where should an inexperienced owner consult for assistance with major repair work?,An experienced mechanic.,His B.S.A. dealer,0.0,0.0,0.0,0.0
+What is the recommended procedure for claiming assistance under the B.S.A. guarantee?,Contact the B.S.A. for assistance.,Claim assistance through the dealer from whom the motorcycle was purchased.,0.060238842382440407,0.02701896679764108,0.013749423344020831,0.1111111111111111
+What is the correct address of the B.S.A. Service Department?,"B.S.A. Service Department, B.S.A. Ltd., 3, M.G. Road, Kolkata, West Bengal, India, 700001.","B.S.A. MOTOR CYCLES LIMITED, SERVICE DEPARTMENT, ARMOURY ROAD, BIRMINGHAM 11",0.30769230769230765,0.16012815380508713,0.05262202728382899,0.4
+What is the recommended procedure for claiming assistance under the guarantee for a new motorcycle?,Contact the dealer for the vehicle and follow the procedure outlined in the warranty for claiming assistance.,The owner must do so through the dealer from whom the machine was purchased.,0.23529411764705885,0.12126781251816653,0.04094492580924107,0.1935483870967742
+What is the recommended torque wrench setting for the Supreme model?,"10 N·m (1.0 kgf-m, 7.0 lb-ft) M10x1.0 (8.0 lb-ft) M10x2.0 (14.0 lb-ft) M10x3.0 (21.0 lb-ft) M10x4.0 (28.0 lb-ft) M10x5.0 (35.0 lb-ft) M10x6.0 (42.0 lb-ft) M10x7.0 (49.0 lb-ft) M10x8.0 (56.0 lb-ft) M10x9.0 (63.0 lb-ft) M10x10",1 to 3,0.0,0.0,0.0,0.028985507246376812
