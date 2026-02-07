@@ -4,7 +4,6 @@ A comprehensive benchmarking suite for evaluating the Phi-2 language model on au
 
 ## Table of Contents
 - [Overview](#overview)
-- [Datasets](#datasets)
 - [Evaluation Metrics](#evaluation-metrics)
 - [Benchmark Results](#benchmark-results)
   - [Two Wheeler Benchmarks](#two-wheeler-benchmarks)
@@ -16,22 +15,10 @@ A comprehensive benchmarking suite for evaluating the Phi-2 language model on au
 ## Overview
 
 This repository contains comprehensive benchmarks evaluating the Phi-2 model's performance on question-answering tasks using automotive manuals. The evaluation covers two distinct domains:
-- **Two Wheeler**: BSA motorcycle manuals
-- **Four Wheeler**: Lexus vehicle manuals
+- **Two Wheeler Dataset**
+- **Four Wheeler Dataset**
 
 The benchmarks assess multiple dimensions of model performance including semantic similarity, text generation quality, accuracy, latency, and memory usage.
-
-## Datasets
-
-### Two Wheeler Dataset
-- **Source**: BSA motorcycle owner's manuals (D14/4 Bantam Supreme and similar models)
-- **Content**: Technical specifications, maintenance procedures, troubleshooting guides
-- **Domain**: Motorcycle repair and maintenance
-
-### Four Wheeler Dataset
-- **Source**: Lexus vehicle owner's manuals
-- **Content**: Vehicle features, safety systems, operation instructions, maintenance guidelines
-- **Domain**: Automotive operation and maintenance
 
 ## Evaluation Metrics
 
@@ -47,7 +34,7 @@ Our benchmark suite evaluates the following metrics:
 
 ## Benchmark Results
 
-### Two Wheeler Benchmarks
+### Two Wheeler Dataset Benchmarks
 
 #### 1. BLEU & ROUGE-L Metrics
 Evaluates the quality of generated text by comparing it with reference answers using BLEU (Bilingual Evaluation Understudy) and ROUGE-L (Recall-Oriented Understudy for Gisting Evaluation - Longest Common Subsequence) metrics.
@@ -100,7 +87,7 @@ Evaluates the memory consumption during model inference.
 
 ---
 
-### Four Wheeler Benchmarks
+### Four Wheeler Dataset Benchmarks
 
 #### 1. BLEU & ROUGE-L Metrics
 Evaluation of text generation quality for Four Wheeler domain questions.
